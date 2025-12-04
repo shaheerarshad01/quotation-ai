@@ -1,0 +1,165 @@
+{
+    "quote_data": {
+        "client_name": "ALACRITY CARGO CLEARING & SHIPPING L.L.C (BRANCH)",
+        "policy_start_date": "2026-10-10",
+        "broker_name": "Wellx.ai",
+        "broker_contact_person": "omar",
+        "relationship_manager": "Sabina",
+        "adjustments_discount": "0",
+        "brokerage_fees": "12.50",
+        "healthx": "7.50",
+        "tpa": "5",
+        "insurer": "5"
+    },
+    "tob_data_list": [
+        {
+            "category_name": {
+                "value": "Category-01 PRIVILEGE",
+                "changed": false,
+                "explanation": "Found exact match 'Category-01 PRIVILEGE' for category identifier"
+            },
+            "policy_start_date": {
+                "value": "2024-09-01",
+                "changed": false,
+                "explanation": "Found exact match '01/09/2024' for policy start date, formatted to '2024-09-01'"
+            },
+            "additional_loading": {
+                "value": "0",
+                "changed": false,
+                "explanation": "No specific value found for additional loading, using default '0'"
+            },
+            "nas_network": {
+                "value": "RN",
+                "changed": false,
+                "explanation": "Identified 'A.1' as the network, which is not a valid option. Using default 'RN'."
+            },
+            "annual_medical": {
+                "value": "AED 1,500,000",
+                "changed": true,
+                "explanation": "You requested for '5000000' for annual medical limit but we have selected '1500000' which is the highest available option that aligns more closely with our business rules"
+            },
+            "ip_room_type": {
+                "value": "Private",
+                "changed": false,
+                "explanation": "Identified 'Standard Private Room' as referring to inpatient room type, selected 'Private'"
+                "explanation": "Identified 'Standard Private Room' as referring to inpatient room type, selected 'Private'"
+            },
+            "copayment_ip_daycase": {
+                "value": "0%",
+                "changed": false,
+                "explanation": "No specific copayment mentioned for Inpatient and Daycare Treatment, implying full coverage. Using default '0%'"
+            },
+            "deductible_consultation": {
+                "value": "20% up to AED 50",
+                "changed": false,
+                "explanation": "Identified '20% Max AED 50' for all consultations deductible, selected exact match '20% up to AED 50'"
+            },
+            "territorial_cover": {
+                "value": "UAE only",
+                "changed": true,
+                "explanation": "You requested for 'World wide excluding US' for territorial cover but we have selected 'UAE only' which aligns more closely with our business rules"
+            },
+            "diagnostic_op_copay": {
+                "value": "0%",
+                "changed": false,
+                "explanation": "Diagnostics are listed as 'Covered' with no specific copay mentioned. Using default '0%'"
+            },
+            "pharmacy_copay": {
+                "value": "0 %",
+                "changed": false,
+                "explanation": "Under 'Prescribed drugs/medications', the 'Coinsurance/Deductible' is listed as 'Covered', which is ambiguous. No specific percentage is provided, so using the default value '0 %'"
+            },
+            "pharmacy_limit": {
+                "value": "Upto AML",
+                "changed": false,
+                "explanation": "Identified 'Prescribed medications limit: Nil' as referring to no specific sub-limit, which corresponds to 'Upto AML'"
+            },
+            "medication_type": {
+                "value": "Branded",
+                "changed": false,
+                "explanation": "No specific value found for medication type, using default 'Branded'"
+            },
+            "pec": {
+                "value": "Upto AML",
+                "changed": false,
+                "explanation": "Identified 'Pre-existing and Chronic conditions...: Covered' as referring to coverage up to the annual limit, selected 'Upto AML'"
+            },
+            "maternity_limit": {
+                "value": "40000",
+                "changed": true,
+                "explanation": "You requested for '36,700' for maternity limit but we have selected '40000' which aligns more closely with our business rules"
+            },
+            "maternity_copay": {
+                "value": "0% copayment. Routine Benefits",
+                "changed": false,
+                "explanation": "Identified 'Deductible/ Coinsurance on Outpatient Consultations: NIL' under Maternity, selected '0% copayment. Routine Benefits'"
+            },
+            "dental_limit": {
+                "value": "5000",
+                "changed": true,
+                "explanation": "You requested for '3,670' for dental limit but we have selected '5000' which aligns more closely with our business rules"
+            },
+            "dental_copay": {
+                "value": "10% copayment. Routine Benefits",
+                "changed": false,
+                "explanation": "No specific copay found for routine dental benefits (only '50% (Orthodontics)' which is not a standard option), using default '10% copayment. Routine Benefits'"
+            },
+            "optical_limit": {
+                "value": "2500",
+                "changed": true,
+                "explanation": "You requested for '2,750' for optical limit but we have selected '2500' which aligns more closely with our business rules"
+            },
+            "optical_copay": {
+                "value": "10% copayment. Routine Benefits",
+                "changed": true,
+                "explanation": "You requested for 'Nil' for optical copay, but '0%' is not an available option. We have selected the default '10% copayment. Routine Benefits' which aligns more closely with our business rules"
+            },
+            "repatriation": {
+                "value": "5,000",
+                "changed": false,
+                "explanation": "No specific value found for repatriation of mortal remains (listed only as 'Covered'), using default '5000'"
+            },
+            "nursing_at_home": {
+                "value": "Not Covered",
+                "changed": true,
+                "explanation": "You requested for 'Covered' for nursing at home, but no specific monetary limit was provided. Per our business rules, we must use an available option, so we have selected the default 'Not Covered'"
+            },
+            "op_psychiatric_limit": {
+                "value": "10,000",
+                "changed": true,
+                "explanation": "You requested for '9,200' for outpatient psychiatric limit but we have selected '10000' which aligns more closely with our business rules"
+            },
+            "op_psychiatric_copay": {
+                "value": "20% of Co-Pay",
+                "changed": true,
+                "explanation": "No specific copay found for outpatient psychiatric treatment. Applying the general outpatient consultation copay of '20% Max AED 50' and selecting the closest available option '20% of Co-Pay'"
+            },
+            "alternative_medicine_limit": {
+                "value": "10,000",
+                "changed": false,
+                "explanation": "Found exact match '10,000' for alternative medicine limit"
+            },
+            "alternative_medicine_copay": {
+                "value": "20% of Co-Pay",
+                "changed": true,
+                "explanation": "No specific copay found for alternative medicine. Applying the general outpatient consultation copay of '20% Max AED 50' and selecting the closest available option '20% of Co-Pay'"
+            },
+            "routine_health_checkup": {
+                "value": "3,000",
+                "changed": true,
+                "explanation": "You requested for '3,670' for routine health checkup but we have selected '3000' which aligns more closely with our business rules"
+            },
+            "physiotherapy_limit": {
+                "value": "Up to AML",
+                "changed": false,
+                "explanation": "Identified 'Physiotherapy: Covered' with no session limit specified, which corresponds to 'Up to AML'"
+            },
+            "physiotherapy_copay": {
+                "value": "20% of Co-Pay",
+                "changed": true,
+                "explanation": "No specific copay found for physiotherapy. Applying the general outpatient consultation copay of '20% Max AED 50' and selecting the closest available option '20% of Co-Pay'"
+            }
+        }
+    ],
+    "excel_file_path": "./attachments\\email_AAMkAGFiZDdkNzU5LTI2MWQtNDBmZi1iNWRjLTJhY2MyNjgzMWFjYgBGAAAAAABXWzGuoy-RT6PmBgUBSnIJBwD16mRpZTY_TZVyykE1CSttAAAAAAEMAAD16mRpZTY_TZVyykE1CSttAABB5bXdAAA=_20250820_133352_387759_5ae58d79\\MemberCensusDataTemplate_standardized.xls"
+}

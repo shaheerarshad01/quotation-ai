@@ -1,0 +1,74 @@
+name: Deploy FastAPI
+
+on:
+  push:
+    branches: [deploy]  # Added main branch too
+ 
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    
+    steps:
+    - name: Checkout code
+      uses: actions/checkout@v4
+    
+    - name: Setup SSH
+      uses: webfactory/ssh-agent@v0.8.0
+      with:
+        ssh-private-key: ${{ secrets.GCP_SSH_KEY }}
+    
+    - name: Add server to known hosts
+      run: ssh-keyscan -H ${{ secrets.GCP_HOST }} >> ~/.ssh/known_hosts
+    
+    - name: Deploy to server
+      run: |
+        ssh ${{ secrets.GCP_USER }}@${{ secrets.GCP_HOST }} << 'EOF'
+          set -e
+          
+          # Activate conda environment
+          source quotaion-venv/bin/activate
+
+          # Navigate to app directory
+          cd quotation-ai
+
+          # Get latest code with proper conflict resolution
+          echo "Fetching latest changes..."
+          git pull https://${{ secrets.TOKEN }}@github.com/Wellx-AI/quotation-ai.git deploy
+          
+          
+          # Install/update dependencies only if requirements.txt changed
+          if git diff --name-only HEAD@{1} HEAD | grep -q "requirements.txt"; then
+            echo "requirements.txt has changed, installing dependencies..."
+            pip install -r requirements.txt
+          else
+            echo "requirements.txt unchanged, skipping dependency installation"
+          fi
+
+          sleep 1
+          sudo pkill -f "python main.py"
+          sleep 1
+          
+          # Verify port is actually free
+          if lsof -Pi :8000 -sTCP:LISTEN -t >/dev/null 2>&1; then
+            echo "Warning: Port 8000 still in use, attempting to free it..."
+            lsof -ti:8000 | xargs kill -9 || true
+            sleep 2
+          fi
+
+          if lsof -Pi :8001 -sTCP:LISTEN -t >/dev/null 2>&1; then
+            echo "Warning: Port 8001 still in use, attempting to free it..."
+            lsof -ti:8001 | xargs kill -9 || true
+            sleep 2
+          fi
+          
+          # Start application with proper uvicorn command
+          echo "Starting FastAPI application..."
+          nohup python main.py webhook > webhook.log 2>&1 &
+          sleep 4
+          nohup python main.py processor > processor.log 2>&1 &
+          sleep 4
+
+          echo "Check they're running"
+          ps aux | grep "main.py"
+          echo "Deployment complete..."
+        EOF

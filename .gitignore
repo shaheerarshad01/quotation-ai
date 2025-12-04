@@ -1,0 +1,18 @@
+quotation-venv
+attachments
+TEMP_CENSUS_FILE_PATH
+.env
+Benefits Table.pdf
+__pycache__/
+attachments/
+email_cache/
+wellx-ai-staging.json
+token.json
+temp_attachments/
+quotation_venv
+*.pdf
+quotation_venv
+test.ipynb
+*.env
+test/.env
+test.zip

@@ -1,0 +1,532 @@
+[{"field": "Category A NAS Network", "available_options": ["RN Abu Dhabi", "Dubai WN/RN3", "Dubai SRN", "CN Abu Dhabi", "SRN Abu Dhabi", "Dubai GN", "Dubai RN", "Dubai GN+", "WN/RN3 Abu Dhabi", "GN Abu Dhabi", "Dubai VN"], "option_to_select": "RN Abu Dhabi"}, {"field": "Category A Annual Medical", "available_options": ["AED 500,000", "AED 300,000", "AED 1,000,000", "AED 1,500,000", "AED 750,000", "AED 250,000"], "option_to_select": "AED 300,000"}, {"field": "Category A Copayment IP/Day-Case", "available_options": ["0%"], "option_to_select": "0%"}, {"field": "Category A Deductible for Consultation", "available_options": ["20% up to AED 100", "AED 25", "20% up to AED 20", "20% up to AED 25", "20% up to AED 30", "10% up to AED 50", "Nil", "AED 75", "20% up to AED 75", "10% up to AED 100", "20%", "AED 20", "20% up to AED 50", "AED 100", "10%", "AED 30", "10% up to AED 25", "10% up to AED 20", "10% up to AED 30", "20% up to AED 10", "10% up to AED 75", "AED 50"], "option_to_select": "20% up to AED 50"}, {"field": "Category A Diagnostic Investigation OP Copay", "available_options": ["0%", "5%", "AED 75", "AED 25", "5% up to AED 50", "20%", "AED 10", "15%", "10% up to AED 50", "15% up to AED 50", "AED 100", "10%", "AED 20", "AED 50", "20% up to AED 50", "AED 30"], "option_to_select": "100%"}, {"field": "Category A Pharmacy Limit", "available_options": ["Up to AED 10,000", "Upto AML", "Up to AED 3,500", "Up to AED 7,500", "Up to AED 3,000", "Up to AED 2,500", "Up to AED 5,000", "Up to AED 15,000"], "option_to_select": "Upto AML"}, {"field": "Category A Medication Type", "available_options": ["Branded", "Generic"], "option_to_select": "Branded"}, {"field": "Category A PEC", "available_options": ["Upto AML", "250000"], "option_to_select": "Upto AML"}, {"field": "Category A Maternity Limit", "available_options": ["Up to AML"], "option_to_select": "Up to AML"}, {"field": "Category A Maternity Copay", "available_options": ["Deductible AED 500", "0% copayment"], "option_to_select": "0% copayment"}, {"field": "Category A Dental Limit", "available_options": ["7500", "10000", "500", "3500", "2000", "Not Covered", "3000", "5000", "2500", "1000"], "option_to_select": "Not Covered"}, {"field": "Category A Optical Limit", "available_options": ["1500", "500", "2000", "300", "Not Covered", "750", "2500", "1000"], "option_to_select": "Not Covered"}, {"field": "Category A Repatriation Limit", "available_options": ["7,500", "20,000", "25,000", "5,000", "10,000", "30,000", "Not Covered"], "option_to_select": "10,000"}, {"field": "Category A Nursing at Home Limit", "available_options": ["3,000", "7,500", "20,000", "24,000", "5,000", "1,500", "2,000", "2,500", "10,000", "Not Covered", "1,000", "15,000"], "option_to_select": "15,000"}, {"field": "Category A OP Psychiatric Limit", "available_options": ["3,000", "7,500", "800", "5,000", "1,500", "2,000", "2,500", "10,000", "Not Covered", "1,000", "15,000", "3,500"], "option_to_select": "10,000"}, {"field": "Category A OP Psychiatric Copay", "available_options": ["0% of Co-Pay", "30% of Co-Pay", "10% of Co-Pay", "20% of Co-Pay"], "option_to_select": "30% of Co-Pay"}, {"field": "Category A Alternative Medicine Limit", "available_options": ["3,000", "7,500", "1,600", "5,000", "1,500", "4,000", "2,000", "2,500", "10,000", "Not Covered", "1,000"], "option_to_select": "2,500"}, {"field": "Category A Alternative Medicine Copay", "available_options": ["0% of Co-Pay", "30% of Co-Pay", "10% of Co-Pay", "20% of Co-Pay"], "option_to_select": "30% of Co-Pay"}, {"field": "Category A Routine Health Check-up", "available_options": ["3,000", "1,500", "2,000", "2,500", "Not Covered", "1,000"], "option_to_select": "Not Covered"}, {"field": "Category A Physiotherapy Limit", "available_options": ["Upto AML"], "option_to_select": null}, {"field": "Category A Physiotherapy Copay", "available_options": ["0% of Co-Pay"], "option_to_select": null}]
+[
+    {
+        "field": "Category A Annual Medical",
+        "available_options": [
+            "AED 300,000",
+            "AED 200,000",
+            "AED 250,000",
+            "AED 150,000",
+            "AED 1,500,000",
+            "AED 500,000",
+            "AED 1,000,000",
+            "AED 750,000"
+        ],
+        "option_to_select": "AED 250,000"
+    },
+    {
+        "field": "Category A Copayment IP/Day-Case",
+        "available_options": [
+            "5%",
+            "10%",
+            "0%",
+            "15%",
+            "20%"
+        ],
+        "option_to_select": "20%"
+    },
+    {
+        "field": "Category A Deductible for Consultation",
+        "available_options": [
+            "10% up to AED 100",
+            "Nil",
+            "10% up to AED 30",
+            "20% up to AED 50",
+            "20% up to AED 10",
+            "10% up to AED 20",
+            "10% up to AED 50",
+            "AED 100",
+            "AED 20",
+            "20% up to AED 30",
+            "AED 30",
+            "20% up to AED 25",
+            "10%",
+            "20% up to AED 20",
+            "20%",
+            "20% up to AED 100",
+            "10% up to AED 75",
+            "AED 75",
+            "10% up to AED 25",
+            "20% up to AED 75",
+            "AED 25",
+            "AED 50"
+        ],
+        "option_to_select": "20% up to AED 50"
+    },
+    {
+        "field": "Category A Diagnostic Investigation OP Copay",
+        "available_options": [
+            "5%",
+            "10%",
+            "0%",
+            "15%",
+            "5% up to AED 50",
+            "10% up to AED 50",
+            "20%",
+            "AED 100",
+            "AED 75",
+            "15% up to AED 50",
+            "AED 20",
+            "AED 25",
+            "AED 10",
+            "20% up to AED 50",
+            "AED 50",
+            "AED 30"
+        ],
+        "option_to_select": "20%"
+    },
+    {
+        "field": "Category A Medication Type",
+        "available_options": [
+            "Generic",
+            "Branded"
+        ],
+        "option_to_select": "Branded"
+    },
+    {
+        "field": "Category A PEC",
+        "available_options": [
+            "250000",
+            "Upto AML",
+            "150000"
+        ],
+        "option_to_select": "Upto AML"
+    },
+    {
+        "field": "Category A Maternity Limit",
+        "available_options": [
+            "30000",
+            "Up to AML",
+            "20000",
+            "7500",
+            "40000",
+            "10000",
+            "15000",
+            "25000",
+            "Not Covered",
+            "50000"
+        ],
+        "option_to_select": "Up to AML"
+    },
+    {
+        "field": "Category A Maternity Copay",
+        "available_options": [
+            "10% copayment. Routine Benefits",
+            "0% copayment. Routine Benefits"
+        ],
+        "option_to_select": "10% copayment. Routine Benefits"
+    },
+    {
+        "field": "Category A Dental Limit",
+        "available_options": [
+            "1000",
+            "7500",
+            "500",
+            "3500",
+            "2500",
+            "10000",
+            "2000",
+            "3000",
+            "Not Covered",
+            "5000"
+        ],
+        "option_to_select": "Not Covered"
+    },
+    {
+        "field": "Category A Optical Limit",
+        "available_options": [
+            "1000",
+            "500",
+            "750",
+            "2500",
+            "300",
+            "2000",
+            "1500",
+            "Not Covered"
+        ],
+        "option_to_select": "Not Covered"
+    },
+    {
+        "field": "Category A Repatriation Limit",
+        "available_options": [
+            "7,500",
+            "5,000",
+            "10,000",
+            "30,000",
+            "25,000",
+            "20,000"
+        ],
+        "option_to_select": "10,000"
+    },
+    {
+        "field": "Category A Nursing at Home Limit",
+        "available_options": [
+            "3,000",
+            "15,000",
+            "7,500",
+            "5,000",
+            "2,000",
+            "10,000",
+            "1,500",
+            "20,000",
+            "2,500",
+            "24,000",
+            "Not Covered",
+            "1,000"
+        ],
+        "option_to_select": "15,000"
+    },
+    {
+        "field": "Category A OP Psychiatric Limit",
+        "available_options": [
+            "3,000",
+            "15,000",
+            "7,500",
+            "5,000",
+            "2,000",
+            "10,000",
+            "800",
+            "1,500",
+            "3,500",
+            "2,500",
+            "Not Covered",
+            "1,000"
+        ],
+        "option_to_select": "10,000"
+    },
+    {
+        "field": "Category A OP Psychiatric Copay",
+        "available_options": [
+            "0% of Co-Pay",
+            "20% of Co-Pay",
+            "30% of Co-Pay",
+            "10% of Co-Pay"
+        ],
+        "option_to_select": "30% of Co-Pay"
+    },
+    {
+        "field": "Category A Alternative Medicine Limit",
+        "available_options": [
+            "3,000",
+            "7,500",
+            "5,000",
+            "2,000",
+            "10,000",
+            "1,600",
+            "4,000",
+            "1,500",
+            "2,500",
+            "Not Covered",
+            "1,000"
+        ],
+        "option_to_select": "2,500"
+    },
+    {
+        "field": "Category A Alternative Medicine Copay",
+        "available_options": [
+            "0% of Co-Pay",
+            "20% of Co-Pay",
+            "30% of Co-Pay",
+            "10% of Co-Pay"
+        ],
+        "option_to_select": "20% of Co-Pay"
+    },
+    {
+        "field": "Category A Routine Health Check-up",
+        "available_options": [
+            "3,000",
+            "2,000",
+            "1,500",
+            "2,500",
+            "Not Covered",
+            "1,000"
+        ],
+        "option_to_select": "Not Covered"
+    },
+    {
+        "field": "Category A Physiotherapy Limit",
+        "available_options": [
+            "9 Sessions",
+            "30 Sessions",
+            "15 Sessions",
+            "12 Sessions",
+            "20 Sessions",
+            "Upto AML",
+            "Not Covered",
+            "24 Sessions",
+            "6 Sessions",
+            "18 Sessions"
+        ],
+        "option_to_select": "Upto AML"
+    },
+    {
+        "field": "Category A Physiotherapy Copay",
+        "available_options": [
+            "0% of Co-Pay",
+            "20% of Co-Pay",
+            "10% of Co-Pay"
+        ],
+        "option_to_select": "20% of Co-Pay"
+    }
+][
+    {
+        "field": "Category A Annual Medical",
+        "available_options": [
+            "AED 200,000",
+            "AED 750,000",
+            "AED 300,000",
+            "AED 250,000",
+            "AED 500,000",
+            "AED 150,000",
+            "AED 1,500,000",
+            "AED 1,000,000"
+        ],
+        "option_to_select": "AED 250,000"
+    },
+    {
+        "field": "Category A Copayment IP/Day-Case",
+        "available_options": [
+            "5%",
+            "20%",
+            "10%",
+            "15%",
+            "0%"
+        ],
+        "option_to_select": "100%"
+    },
+    {
+        "field": "Category A Deductible for Consultation",
+        "available_options": [
+            "20% up to AED 20",
+            "AED 25",
+            "AED 30",
+            "10%",
+            "20% up to AED 30",
+            "20% up to AED 100",
+            "20% up to AED 75",
+            "10% up to AED 100",
+            "20% up to AED 10",
+            "10% up to AED 50",
+            "20% up to AED 50",
+            "10% up to AED 75",
+            "AED 20",
+            "AED 75",
+            "20% up to AED 25",
+            "20%",
+            "Nil",
+            "10% up to AED 25",
+            "AED 50",
+            "10% up to AED 30",
+            "10% up to AED 20",
+            "AED 100"
+        ],
+        "option_to_select": "20% up to AED 100"
+    },
+    {
+        "field": "Category A Diagnostic Investigation OP Copay",
+        "available_options": [
+            "AED 50",
+            "AED 75",
+            "5% up to AED 50",
+            "AED 10",
+            "5%",
+            "20%",
+            "AED 25",
+            "10%",
+            "AED 30",
+            "AED 100",
+            "10% up to AED 50",
+            "15% up to AED 50",
+            "15%",
+            "20% up to AED 50",
+            "AED 20",
+            "0%"
+        ],
+        "option_to_select": "AED 100"
+    },
+    {
+        "field": "Category A Medication Type",
+        "available_options": [
+            "Generic",
+            "Branded"
+        ],
+        "option_to_select": "Branded"
+    },
+    {
+        "field": "Category A PEC",
+        "available_options": [
+            "250000",
+            "150000",
+            "Upto AML"
+        ],
+        "option_to_select": "Upto AML"
+    },
+    {
+        "field": "Category A Maternity Limit",
+        "available_options": [
+            "15000",
+            "7500",
+            "40000",
+            "25000",
+            "50000",
+            "10000",
+            "30000",
+            "Not Covered",
+            "20000",
+            "Up to AML"
+        ],
+        "option_to_select": "Not Covered"
+    },
+    {
+        "field": "Category A Dental Limit",
+        "available_options": [
+            "500",
+            "7500",
+            "1000",
+            "3500",
+            "2500",
+            "10000",
+            "5000",
+            "Not Covered",
+            "3000",
+            "2000"
+        ],
+        "option_to_select": "Not Covered"
+    },
+    {
+        "field": "Category A Optical Limit",
+        "available_options": [
+            "500",
+            "1500",
+            "1000",
+            "300",
+            "2500",
+            "Not Covered",
+            "2000",
+            "750"
+        ],
+        "option_to_select": "Not Covered"
+    },
+    {
+        "field": "Category A Repatriation Limit",
+        "available_options": [
+            "30,000",
+            "10,000",
+            "5,000",
+            "7,500",
+            "20,000",
+            "25,000"
+        ],
+        "option_to_select": "10,000"
+    },
+    {
+        "field": "Category A Nursing at Home Limit",
+        "available_options": [
+            "1,000",
+            "10,000",
+            "15,000",
+            "1,500",
+            "5,000",
+            "2,500",
+            "7,500",
+            "3,000",
+            "20,000",
+            "Not Covered",
+            "24,000",
+            "2,000"
+        ],
+        "option_to_select": "15,000"
+    },
+    {
+        "field": "Category A OP Psychiatric Limit",
+        "available_options": [
+            "1,000",
+            "10,000",
+            "15,000",
+            "1,500",
+            "3,500",
+            "5,000",
+            "2,500",
+            "7,500",
+            "3,000",
+            "800",
+            "Not Covered",
+            "2,000"
+        ],
+        "option_to_select": "10,000"
+    },
+    {
+        "field": "Category A OP Psychiatric Copay",
+        "available_options": [
+            "20% of Co-Pay",
+            "30% of Co-Pay",
+            "0% of Co-Pay",
+            "10% of Co-Pay"
+        ],
+        "option_to_select": "20% of Co-Pay"
+    },
+    {
+        "field": "Category A Alternative Medicine Limit",
+        "available_options": [
+            "1,000",
+            "10,000",
+            "1,500",
+            "5,000",
+            "2,500",
+            "7,500",
+            "3,000",
+            "1,600",
+            "Not Covered",
+            "4,000",
+            "2,000"
+        ],
+        "option_to_select": "2,500"
+    },
+    {
+        "field": "Category A Alternative Medicine Copay",
+        "available_options": [
+            "20% of Co-Pay",
+            "30% of Co-Pay",
+            "0% of Co-Pay",
+            "10% of Co-Pay"
+        ],
+        "option_to_select": "20% of Co-Pay"
+    },
+    {
+        "field": "Category A Routine Health Check-up",
+        "available_options": [
+            "1,000",
+            "1,500",
+            "2,500",
+            "3,000",
+            "Not Covered",
+            "2,000"
+        ],
+        "option_to_select": "Not Covered"
+    },
+    {
+        "field": "Category A Physiotherapy Limit",
+        "available_options": [
+            "20 Sessions",
+            "18 Sessions",
+            "6 Sessions",
+            "9 Sessions",
+            "24 Sessions",
+            "15 Sessions",
+            "Not Covered",
+            "Upto AML",
+            "30 Sessions",
+            "12 Sessions"
+        ],
+        "option_to_select": "30 Sessions"
+    },
+    {
+        "field": "Category A Physiotherapy Copay",
+        "available_options": [
+            "20% of Co-Pay",
+            "0% of Co-Pay",
+            "10% of Co-Pay"
+        ],
+        "option_to_select": "20% of Co-Pay"
+    }
+]
